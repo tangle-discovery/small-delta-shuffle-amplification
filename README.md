@@ -1,6 +1,6 @@
 # The small-delta constant for privacy amplification by shuffling
 
-The uniform asymptotic formula fails when δ = d/√n for a suitable fixed positive d. For a fixed local privacy parameter ε₀ > 0, put a = exp(ε₀) and J = (a − 1)² max{1/a, 2/(a + 2)}. The proof gives worst-case shuffled privacy loss asymptotic to √(2J ln(1/(δ√n))/n) for countable outputs when δ√n tends to zero and δ ≥ exp(−c n^(1/3)) for a suitable c > 0. The upper bound allows different inputs for all other users. The proof was written and checked by AI agents; no person has reviewed it.
+The uniform asymptotic formula fails when δ = d/√n for a suitable fixed positive d. For a fixed local privacy parameter ε₀ > 0, put a = exp(ε₀) and J = (a − 1)² max{1/a, 2/(a + 2)}. Over common ε₀-locally private randomizers with countable output and neighboring datasets, with each user randomizing independently, the worst-case shuffled privacy loss is asymptotic to √(2J ln(1/(δ√n))/n) when δ√n tends to zero and δ ≥ exp(−c n^(1/3)) for a suitable c > 0. The upper bound allows different inputs for all other users. The proof was written and checked by AI agents; no person has reviewed it.
 
 ## How to check it
 
